@@ -1,5 +1,3 @@
-# Architecture Decision Record
-
 > Documenting architectural decisions helps a project succeed by helping current and future contributors understand the reasons for doing things a certain way.
 
 ## How to use?
