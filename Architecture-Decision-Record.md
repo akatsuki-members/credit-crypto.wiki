@@ -20,7 +20,7 @@
 
 ## Decisions
 
-* Testing
+### Testing
 
 1. [29/06/2022] We are going to use [testify](https://github.com/stretchr/testify) as the testing Library for Go.
 
@@ -41,7 +41,7 @@
         * [-] Coding assertions where you need to compare slices, maps and structs using native library could be cumbersome.
         * [-] Project will have a dependency with `testify`.
 
-* Logs
+### Logs
 
 1. [03/07/2022] We are going to add plenty of logs to our applications.
 
