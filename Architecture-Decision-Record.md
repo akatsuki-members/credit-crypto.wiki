@@ -60,6 +60,13 @@
         * All apps need to log when they start and shut down.
         * All apps must print the listening ports if any exists.
         * All apps must print the reason why the app can't start. Missing env vars, configurations and so on.
+    - Status
+        * Pending for approval
+    - Consequences
+        * [+] Applications easy to debug in superior environments.
+        * [+] Developers can check application behaviour using DEBUG level.
+        * [-] Without proper logging implementation application performance may degraded.
+
 
 
 ## Resources
