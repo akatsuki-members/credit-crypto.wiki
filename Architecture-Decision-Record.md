@@ -41,6 +41,27 @@
         * [-] Coding assertions where you need to compare slices, maps and structs using native library could be cumbersome.
         * [-] Project will have a dependency with `testify`.
 
+* Logs
+
+1. [03/07/2022] We are going to add plenty of logs to our applications.
+
+    - Why? 
+        * Application debugging doesn't just happen at the time of development, it happens in the QA and production environments.
+        * Debugging a bug in the production environment without proper feedback is a nightmare.
+    - What/How?
+        * We are going to handle DEBUG, INFO, WARNING and ERROR levels.
+        * Each log should have json format.
+        * Each log should show the following fields: application, package, receiver (if exists) and function/method.
+        * Each function should log when it is called in INFO.
+        * Each function should print the given parameters when an ERROR happens and print what it was trying to do.
+        * If the function creates and executes an sql command, it must log the SQL with parameters if an error occurs.
+        * If the function calls an external endpoint or platform and it gets an error, all the information related to the call must be printed.
+        * Functions can print at DEBUG level any information developers need to debug errors in lower environments.
+        * All apps need to log when they start and shut down.
+        * All apps must print the listening ports if any exists.
+        * All apps must print the reason why the app can't start. Missing env vars, configurations and so on.
+
+
 ## Resources
 
 * Why you should be using architecture decision records to document your project
