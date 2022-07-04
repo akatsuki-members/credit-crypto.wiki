@@ -22,7 +22,7 @@
 
 ### Foundational
 
-1 [04/07/2022] we don’t make things easy to do, we make things easy to understand.
+1. [04/07/2022] we don’t make things easy to do, we make things easy to understand.
 
     - Why? 
         * Maintainability and extensibility are important to guarantee project evolution.
