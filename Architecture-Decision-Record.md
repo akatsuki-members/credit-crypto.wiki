@@ -20,6 +20,23 @@
 
 ## Decisions
 
+### Foundational
+
+1 [04/07/2022] we don’t make things easy to do, we make things easy to understand.
+
+    - Why? 
+        * Maintainability and extensibility are important to guarantee project evolution.
+    - What/How?
+        * Avoiding Frameworks.
+        * Writing clean code.
+        * Avoiding interface pollution. 
+        * Avoid unnecessary abstractions.
+    - Status
+        * Pending for approval
+    - Consequences
+        * [+] Increase maintainability.
+        * [+] Increase extensibility.
+
 ### Testing
 
 1. [29/06/2022] We are going to use [testify](https://github.com/stretchr/testify) as the testing Library for Go.
