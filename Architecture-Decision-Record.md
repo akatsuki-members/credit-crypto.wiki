@@ -106,7 +106,49 @@
         * [+] Easy exportable sql to another databases.
         * [-] Changes in the ER should be executed using the dbml.
 
+### SQL
 
+1. [06/07/2022] We are going to use the idiomatic way to use a SQL-like with database/sql package
+
+    - Why? 
+        * We need to integrate with the db using an idiomatic way to use SQL.
+        * We need a lightweight interface to a row-oriented database
+    - What/How?
+        * We did a validation of this package/libraries: 
+
+            GORM
+            [+] CRUD functions already implemented.
+            [-] Must learn to write queries using gorm's function
+            [-] Run slowly on high load
+
+            SQLC:
+            [+] Very fast and easy to use
+            [+] Authomatic code generation
+            [+] Catch sql query errors before generating code
+            [-] Only supports for now Postgresql. MySQL is experimented
+
+            SQLX:
+            [+] Quite fast & easy to use
+            [+] Fields mapping via query text & struct tags
+            [-] Failure won't occur until runtime
+            
+            DATABASE / SQL:
+            [+] Very fast & straightforward
+            [+] Manual mapping sql fields to variable
+            [+] Idiomatic way to write SQL
+            [-] Easy to make mistakes, not caught until runtime.
+
+            Hence  according with the previous evaluation we need to discard:
+            SQLC should be discard because only supports Postgresql and the project is not mature.
+            GORM should be discard because has a several performance issues in high traffic, increase the time between 3 to 5 times.
+
+            By the way the correct decision should be between the standard library DATABASE/SQL or SQLX, both has NFRs/quality attributes like nice performance, the recommendation is to use the idiomatic way DATABASE/SQL
+
+    - Status
+        * Pending for approval
+    - Consequences
+        * [+] Easy database integration
+        * [+] Idiomatic sql-like
 
 ## Resources
 
