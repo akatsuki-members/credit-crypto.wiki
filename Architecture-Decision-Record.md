@@ -98,8 +98,6 @@
         * The sql export should support index creation
         * The sql export should support default values in table creation.
         * The sql export should support enumerated values.
-        * Each function should log when it is called in INFO.
-        * Each function should print the given parameters when an ERROR happens and print what it was trying to do.
     - Status
         * Pending for approval
     - Consequences
