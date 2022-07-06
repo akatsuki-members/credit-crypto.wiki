@@ -150,6 +150,42 @@
         * [+] Easy database integration
         * [+] Idiomatic sql-like
 
+
+### Security token based authentication
+
+1. [06/07/2022] We are going to use PASETO for token based authentication
+
+    - Why? 
+        * We need to secure the communication of the APIs
+        * We need to evaluate the security issues regarding to the differents specifications to select the appropiate tool
+    - What/How?
+        * We did a validation of this reference: 
+
+            JWT
+            [+] Good Documentation
+            [+] Easy to understand
+            [+] Easy to implement
+            [-] Discovered several security issues
+            [-] the token in the header reveal the algorithm used to build the token 
+
+            PASETO:
+            [+] The industry is moving on PASETO which promises to bring better security app. 
+            [+] PASETO, or Platform Agnostic Security Token is one of the most successful design that are being widely accepepted as the best secured alternative to jwt.
+            [+] Stronger algorithms
+            [+] No more "alg" header or "none" algorithm
+            [+] Easy to implement 
+
+
+            Hence  according with the previous evaluation we need to use PASETO.
+
+    - Status
+        * Pending for approval
+    - Consequences
+        * [+] Better security of our app
+        * [+] Non-trivial forgery + Stronger algorithms
+
+
+
 ## Resources
 
 * Why you should be using architecture decision records to document your project
