@@ -84,6 +84,30 @@
         * [+] Developers can check application behaviour using DEBUG level.
         * [-] Without proper logging implementation application performance may degraded.
 
+### DBML
+
+1. [06/07/2022] We are going to do a ER diagrams writing code
+
+    - Why? 
+        * We need a good documentation of the Database to improve the onboarding of new members to the team.
+        * We need to do the diagrams writing code to have a portable solution.
+        * We need a standard codification to do the db diagrams and besides allow the SQL export to differents databases. 
+    - What/How?
+        * DBML (Database Markup Language) is an open-source DSL language designed to define and document database schemas and structures. It is designed to be simple, consistent and highly-readable.
+        * The sql export should support auto-incremental sequences
+        * The sql export should support index creation
+        * The sql export should support default values in table creation.
+        * The sql export should support enumerated values.
+        * Each function should log when it is called in INFO.
+        * Each function should print the given parameters when an ERROR happens and print what it was trying to do.
+    - Status
+        * Pending for approval
+    - Consequences
+        * [+] Easy members onboarding
+        * [+] Easy documentation review
+        * [+] Easy exportable sql to another databases.
+        * [-] Changes in the ER should be executed using the dbml.
+
 
 
 ## Resources
