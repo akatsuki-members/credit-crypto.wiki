@@ -108,7 +108,7 @@
 
 ### SQL
 
-1. [06/07/2022] We are going to use the idiomatic way to use a SQL-like with database/sql package
+1. [06/07/2022] We are going to use the idiomatic way to use a SQL-like with database/sql package and use also SQLX, this is the reason:
 
     - Why? 
         * We need to integrate with the db using an idiomatic way to use SQL.
@@ -142,10 +142,10 @@
             SQLC should be discard because only supports Postgresql and the project is not mature.
             GORM should be discard because has a several performance issues in high traffic, increase the time between 3 to 5 times.
 
-            By the way the correct decision should be between the standard library DATABASE/SQL or SQLX, both has NFRs/quality attributes like nice performance, the recommendation is to use the idiomatic way DATABASE/SQL
+            By the way the correct decision should be between the standard library DATABASE/SQL or SQLX, both has NFRs/quality attributes like nice performance, the recommendation is to use the idiomatic way DATABASE/SQL and also SQLX.
 
     - Status
-        * Pending for approval
+        * Approved
     - Consequences
         * [+] Easy database integration
         * [+] Idiomatic sql-like
