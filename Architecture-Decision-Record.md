@@ -175,11 +175,10 @@
             [+] No more "alg" header or "none" algorithm
             [+] Easy to implement 
 
-
             Hence  according with the previous evaluation we need to use PASETO.
 
     - Status
-        * Pending for approval
+        * Approved
     - Consequences
         * [+] Better security of our app
         * [+] Non-trivial forgery + Stronger algorithms
