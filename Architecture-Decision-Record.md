@@ -99,7 +99,7 @@
         * The sql export should support default values in table creation.
         * The sql export should support enumerated values.
     - Status
-        * Pending for approval
+        * Approved
     - Consequences
         * [+] Easy members onboarding
         * [+] Easy documentation review
