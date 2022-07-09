@@ -84,6 +84,47 @@
         * [+] Developers can check application behaviour using DEBUG level.
         * [-] Without proper logging implementation application performance may degraded.
 
+### Package Logs
+
+1. [03/07/2022] We are going to use [zerolog](https://github.com/rs/zerolog#) as logger to the application
+
+    - Why? 
+        * To do debugging in dev/test/prod we need a logger solution that easily provide details of the logs events with a configurable format
+        * We need a nice log with a nice performance.
+        * The logs should have a level configuration and support panic and fatal problems to improve the error management
+    - What/How?
+        * We did the next analysis:
+            
+            ZAP 
+            [+] Nice documentation developed by Uber
+            [+] Greater performance
+            [+] Support structured JSON  
+            [+] Contains log level information, timestamp, file name, line number and log messages
+            [+] Could be customized to support more human friendly read    
+
+            LOGRUS 
+            [-] it has a bad performance hence this quality requirement reject this package.
+
+            APEX/LOG
+            [-] it has a bad performance hence this quality requirement reject this package.
+
+            LOG15
+            [-] it has a bad performance hence this quality requirement reject this package.
+
+            ZEROLOG
+            [+] Inspired in ZAP but with better performance (benchmarks confirm that)
+            [+] Very easy understanding and simplicity of the API
+            [+] Support seven logs levels PANIC, FATAL, ERROR, WARN, INFO, DEBUG, TRACE
+            [+] Support contextual logging
+            [+] Support structured JSON
+
+    - Status
+        * Pending for approval
+    - Consequences
+        * [+] Applications easy to debug in superior environments.
+        * [+] Developers can check application behaviour using DEBUG level.
+        * [+] Easy integration with monitoring tools.
+
 ### DBML
 
 1. [06/07/2022] We are going to do a ER diagrams writing code
