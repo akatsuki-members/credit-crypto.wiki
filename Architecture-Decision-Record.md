@@ -191,6 +191,7 @@
         * [+] Easy database integration
         * [+] Idiomatic sql-like
 
+### Monorepo (building)
 
 ### Security token based authentication
 
@@ -233,3 +234,4 @@
 
 * DOCUMENTING ARCHITECTURE DECISIONS
     - https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+
