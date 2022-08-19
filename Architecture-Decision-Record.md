@@ -193,6 +193,8 @@
 
 ### Monorepo 
 
+1. [06/07/2022] We are going to use monorepo instead polyrepo due the following reasons: 
+
     - Benefits of monorepos
       
       * The monorepo approach has several advantages:
